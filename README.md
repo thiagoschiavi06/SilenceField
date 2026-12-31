@@ -4,6 +4,8 @@ Landing page conceitual de um dispositivo vestível de **cancelamento
 de ruído pessoal**: a ideia é criar uma bolha de silêncio ao redor de
 quem usa, sem fones.
 
+> ▶️ **[Ver a página](https://thiagoschiavi06.github.io/SilenceField/)**
+
 ## Sobre o projeto
 
 Página de apresentação do conceito, com seções sobre o produto, suas
@@ -16,10 +18,6 @@ imagem conceitual do dispositivo.
 - CSS
 - JavaScript
 
-## Como ver
-
-Abra o `index.html` no navegador, ou ative o GitHub Pages nas
-configurações do repositório para publicar a página.
 
 ---
 
